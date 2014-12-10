@@ -10,3 +10,8 @@ Welcome to the MidiPlayground wiki!
  * change sketchbook.path=... to the path to the git repo directory
 * make sure repo has a /libraries subdirectory
 * use the standard arduino convention of 1 subdir per project, containing 1 *.ino file and optionally multiple *.h and *.cpp file for 'libraries'
+
+### Install arduino on Linux
+
+* LinuxMint 17.1
+* ...
