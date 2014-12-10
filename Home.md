@@ -15,3 +15,7 @@ Welcome to the MidiPlayground wiki!
 
 * LinuxMint 17.1
 * ...
+
+### Arduino development using QtCreator
+
+[http://lucidarme.me/?p=3282](http://lucidarme.me/?p=3282)
