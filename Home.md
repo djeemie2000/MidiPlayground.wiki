@@ -18,4 +18,7 @@ Welcome to the MidiPlayground wiki!
 
 ### Arduino development using QtCreator
 
-[http://lucidarme.me/?p=3282](http://lucidarme.me/?p=3282)
+* [http://lucidarme.me/?p=3282](http://lucidarme.me/?p=3282)
+* the templates/wizard stuff is in ~/Qt/Tools/QtCreator/share/qtcreator/templates/wizards/ nd not in /usr/share/... 
+* ...
+
