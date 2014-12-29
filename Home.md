@@ -22,3 +22,8 @@ Welcome to the MidiPlayground wiki!
 * the templates/wizard stuff is in ~/Qt/Tools/QtCreator/share/qtcreator/templates/wizards/ nd not in /usr/share/... 
 * ...
 
+### Arduino Uno timings
+
+* AnalogRead x 10000 = 1120 msec => 1.1 mSec
+* DigitalRead x 10000 = 50 msec => 5 uSec
+* DigitalWrite x 10000 = 53 msec => 5 uSec
