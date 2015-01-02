@@ -20,8 +20,12 @@ Welcome to the MidiPlayground wiki!
 
 * [http://lucidarme.me/?p=3282](http://lucidarme.me/?p=3282)
 * the templates/wizard stuff is in ~/Qt/Tools/QtCreator/share/qtcreator/templates/wizards/ nd not in /usr/share/... 
+* -> crashes on virtual machine
 * ...
 
+* http://www.jayway.com/2011/09/22/using-qtcreator-for-arduino-development/
+
+* http://www.geekbraindump.com/2014/08/18/arduino-development-using-qtcreator-ide-in-linux/
 ### Arduino Uno timings
 
 * AnalogRead x 10000 = 1120 msec => 1.1 mSec
