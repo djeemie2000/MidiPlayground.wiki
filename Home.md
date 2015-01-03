@@ -14,9 +14,9 @@ Welcome to the MidiPlayground wiki!
 
 ### Install arduino on Linux
 
-* LinuxMint 17.1
-* sudo apt-get install arduino
-* -> done!
+* LinuxMint 17.1:
+ * sudo apt-get install arduino
+ * -> done!
 
 ### Arduino development using QtCreator
 
@@ -33,7 +33,10 @@ Welcome to the MidiPlayground wiki!
  * -> works on development pc
  * -> crashes on virtual machine (why?)
 * Note: with the generated project, need to change the build directory in Projects tab to MyProjectNAme/src since all sources are put in the src directory by the wizard
-* 
+* Note: change Run option in the Projects tab according to the instructions in the link above 
+ * Executable: make
+ * Arguments: upload
+ * Note: Run in terminal is optional, will be in Application output otherwise
 
 * http://www.jayway.com/2011/09/22/using-qtcreator-for-arduino-development/
  * -> not tried yet
