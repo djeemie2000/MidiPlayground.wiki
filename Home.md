@@ -23,7 +23,8 @@ Welcome to the MidiPlayground wiki!
 * the templates/wizard stuff is in ~/Qt/Tools/QtCreator/share/qtcreator/templates/wizards/ , not in /usr/share/... 
 * read the install.txt in the extracted archive:
  * copy the following file:  sudo cp 60-avrisp.rules /etc/udev/rules.d/ 
- * exectute on copied atmega and arduino dirs: sudo chmod -R 755 
+ * and do not forget to execute this: sudo service udev restart
+ * execute on copied atmega and arduino dirs: sudo chmod -R 755 /arduino /atmega
 * -> works on development pc
 * -> crashes on virtual machine
 * ...
