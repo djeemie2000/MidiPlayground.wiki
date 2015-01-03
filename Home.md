@@ -19,7 +19,12 @@ Welcome to the MidiPlayground wiki!
 ### Arduino development using QtCreator
 
 * [http://lucidarme.me/?p=3282](http://lucidarme.me/?p=3282)
-* the templates/wizard stuff is in ~/Qt/Tools/QtCreator/share/qtcreator/templates/wizards/ nd not in /usr/share/... 
+* extract the archive
+* the templates/wizard stuff is in ~/Qt/Tools/QtCreator/share/qtcreator/templates/wizards/ , not in /usr/share/... 
+* read the install.txt in the extracted archive:
+ * copy the following file:  sudo cp 60-avrisp.rules /etc/udev/rules.d/ 
+ * exectute on copied atmega and arduino dirs: sudo chmod -R 755 
+* -> works on development pc
 * -> crashes on virtual machine
 * ...
 
