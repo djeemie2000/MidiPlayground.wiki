@@ -1,4 +1,4 @@
-### Arduino Uno timings
+## Arduino Uno timings
 
 * AnalogRead x 10000 = 1120 msec => 1.1 mSec
 * DigitalRead x 10000 = 50 msec => 5 uSec
