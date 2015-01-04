@@ -1,6 +1,6 @@
-### Arduino development using QtCreator
+## Arduino development using QtCreator
 
-#### Installing
+### Installing
 
 * [http://lucidarme.me/?p=3282](http://lucidarme.me/?p=3282)
 * extract the archive
@@ -18,13 +18,7 @@
  * Arguments: upload
  * Note: Run in terminal is optional, will be in Application output otherwise
 
-* http://www.jayway.com/2011/09/22/using-qtcreator-for-arduino-development/
- * -> not tried yet
-
-* http://www.geekbraindump.com/2014/08/18/arduino-development-using-qtcreator-ide-in-linux/
- * -> not tried yet
-
-#### HowTo create a arduino sketch that can be edited in QtCreator and Arduino IDE
+### HowTo create a arduino sketch that can be edited in QtCreator and Arduino IDE
 
 * Arduino requires
  * subdir with sketch name
@@ -45,4 +39,9 @@
  * highlighting and code completion will work in QtCreator
   * you may need to close and reopen the project once before highlighting takes effect
 
+### Alternatives
 
+* http://www.jayway.com/2011/09/22/using-qtcreator-for-arduino-development/
+ * -> not tried yet
+* http://www.geekbraindump.com/2014/08/18/arduino-development-using-qtcreator-ide-in-linux/
+ * -> not tried yet
