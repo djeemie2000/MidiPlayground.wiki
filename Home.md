@@ -1,7 +1,12 @@
 Welcome to the MidiPlayground wiki!
 
+## Install arduino on Linux
 
-### HowTo put arduino code in a git repository
+* LinuxMint 17.1:
+ * sudo apt-get install arduino
+ * -> done!
+
+## HowTo put arduino code in a git repository
 
 * create a local clone of the repository
 * edit the arduino config file
@@ -11,10 +16,4 @@ Welcome to the MidiPlayground wiki!
 * make sure repo has a /libraries subdirectory
 * use the standard arduino convention of 1 subdir per project, containing 1 *.ino file and optionally multiple *.h and *.cpp file for 'libraries'
  * Make sure the *.ino file has the same name as the subdir
-
-### Install arduino on Linux
-
-* LinuxMint 17.1:
- * sudo apt-get install arduino
- * -> done!
 
