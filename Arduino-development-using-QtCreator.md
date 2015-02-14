@@ -15,6 +15,9 @@
   * this seems to be a bug int QtCreator 3.3.0 which crashes on any import project: see http://download.qt.io/snapshots/qtcreator/master/latest/ 
   * downloaded latest development snapshot from http://download.qt.io/snapshots/qtcreator/master/latest/ and installed it
   * => worked ok
+  * Note: 
+   * manual add qt version in options -> Build & Run -> Qt version : browse to /home/pj/Qt/5.4/gcc_64/bin/qmake 
+   * in kits: in Desktop select the added Qt version
 * Note: with the generated project, need to change the build directory in Projects tab to MyProjectNAme/src since all sources are put in the src directory by the wizard
 * Note: change Run option in the Projects tab according to the instructions in the link above 
  * Executable: make
