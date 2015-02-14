@@ -12,6 +12,9 @@
 * result:
  * -> works on development pc
  * -> crashes on virtual machine (why?)
+  * this seems to be a bug int QtCreator 3.3.0 which crashes on any import project: see http://download.qt.io/snapshots/qtcreator/master/latest/ 
+  * downloaded latest development snapshot from http://download.qt.io/snapshots/qtcreator/master/latest/ and installed it
+  * => worked ok
 * Note: with the generated project, need to change the build directory in Projects tab to MyProjectNAme/src since all sources are put in the src directory by the wizard
 * Note: change Run option in the Projects tab according to the instructions in the link above 
  * Executable: make
