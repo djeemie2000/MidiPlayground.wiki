@@ -20,13 +20,14 @@ Installing nucleo support on linux Mint 17.1
  * https://pypi.python.org/pypi/colorama -> download -> extract -> python setup.py install
 * use pip https://pip.pypa.io/en/latest/installing/ 
  * download get-pip.py and run it
- * now : pip install whatever 
+ * now : sudo pip install whatever 
+* => install colorama, jinja2, 
 
 * goto https://developer.mbed.org/handbook/mbed-tools
 * follow instructions:
 * in mbed repo, in /workspace_tools create a file called private_settings.py containing GCC_ARM_PATH = "/home/pj/ToolChains/gcc-arm-none-eabi-4_9-2015q3/bin" 
-* python builp.py -m Nucleo-F411RE -t GCC_ARM
- * platforms: see README.md in repo root
+* python builp.py -m NUCLEO_F411RE -t GCC_ARM
+ * platforms: see ??
  * toolchain: see web page above
 * ...
 
