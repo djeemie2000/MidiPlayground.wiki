@@ -9,3 +9,11 @@ Installing nucleo support on linux Mint 17.1
 * goto https://launchpad.net/gcc-arm-embedded 
 * download latest linux tarball
 * extract tarball (e.g. to home/ToolChains)
+** tar xjf gcc-arm-none-eabi-*-yyyymmdd-mac.tar.bz2 or gui extract
+
+## mbed stuff
+
+* goto https://developer.mbed.org/handbook/mbed-tools
+* follow instructions:
+** ...
+
