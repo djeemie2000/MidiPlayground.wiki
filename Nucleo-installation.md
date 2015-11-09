@@ -14,6 +14,7 @@ Installing nucleo support on linux Mint 17.1
 ## mbed stuff
 
 * goto https://developer.mbed.org/handbook/mbed-tools
+* make sure python is pre-installed (required by ...)
 * follow instructions:
 ** ...
 
