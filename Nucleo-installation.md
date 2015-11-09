@@ -28,7 +28,7 @@ Installing nucleo support on linux Mint 17.1
 * goto https://developer.mbed.org/handbook/mbed-tools
 * follow instructions:
 * in mbed repo, in /workspace_tools create a file called private_settings.py containing GCC_ARM_PATH = "/home/pj/ToolChains/gcc-arm-none-eabi-4_9-2015q3/bin" 
-* python builp.py -m NUCLEO_F411RE -t GCC_ARM
+* python build.py -m NUCLEO_F411RE -t GCC_ARM
  * platforms: see ??
  * toolchain: see web page above
 * wait (approx 10 seconds) untill it is finished
