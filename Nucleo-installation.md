@@ -34,12 +34,15 @@ Installing nucleo support on linux Mint 17.1
 * wait (approx 10 seconds) untill it is finished
 * check if tests are building: 
  * python workspace_tools/make.py -m NUCLEO_F411RE -t GCC_ARM -p 0 
- * -p indicates which test to be build 
+  * -p indicates which test to be build 
+ * deliverables in /build/test/NUCLEO_F411RE/GCC_ARM/
 * export a test: 
  *  python workspace_tools/project.py -m NUCLEO_F411RE -i gcc_arm -p 0
    * -p 0 -> project 0
    * -m platform
    * -i exporter toolchain 
+ * deliverables in build/export/MBED_A1_gcc_arm_NUCLEO_F411RE.zip and /build/export/workspace/MBED_A1/*
+
    
 
 
