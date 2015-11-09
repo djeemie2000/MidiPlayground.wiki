@@ -13,9 +13,14 @@ Installing nucleo support on linux Mint 17.1
 
 ## mbed stuff
 
+### prerequisites
+
 * make sure python is pre-installed (required by ...)
 * install colorama:
  * https://pypi.python.org/pypi/colorama -> download -> extract -> python setup.py install
+* use pip https://pip.pypa.io/en/latest/installing/ 
+ * download get-pip.py and run it
+ * now : pip install whatever 
 
 * goto https://developer.mbed.org/handbook/mbed-tools
 * follow instructions:
