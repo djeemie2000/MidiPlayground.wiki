@@ -31,5 +31,5 @@ Installing nucleo support on linux Mint 17.1
 * python builp.py -m NUCLEO_F411RE -t GCC_ARM
  * platforms: see ??
  * toolchain: see web page above
-* ...
+* wait (approx 10 seconds) untill it is finished
 
