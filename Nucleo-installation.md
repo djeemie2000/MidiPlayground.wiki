@@ -41,7 +41,13 @@ Installing nucleo support on linux Mint 17.1
    * -p 0 -> project 0
    * -m platform
    * -i exporter toolchain 
- * deliverables in build/export/MBED_A1_gcc_arm_NUCLEO_F411RE.zip and /build/export/workspace/MBED_A1/*
+ * deliverables in build/export/MBED_A1_gcc_arm_NUCLEO_F411RE.zip 
+
+### Contents of an exported project
+
+* ...
+* ...
+
 
    
 
