@@ -32,4 +32,7 @@ Installing nucleo support on linux Mint 17.1
  * platforms: see ??
  * toolchain: see web page above
 * wait (approx 10 seconds) untill it is finished
+* check if tests are building: 
+ * python workspace_tools/make.py -m NUCLEO_F411RE -t GCC_ARM -p 0 
+ * -p indicates which test to be build 
 
