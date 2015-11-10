@@ -9,7 +9,8 @@ Installing nucleo support on linux Mint 17.1
 * goto https://launchpad.net/gcc-arm-embedded 
 * download latest linux tarball
 * extract tarball (e.g. to home/ToolChains)
-** tar xjf gcc-arm-none-eabi-*-yyyymmdd-mac.tar.bz2 or gui extract
+ * tar xjf gcc-arm-none-eabi-*-yyyymmdd-mac.tar.bz2 
+ * or gui extract
 
 ## mbed stuff
 
@@ -28,13 +29,16 @@ Installing nucleo support on linux Mint 17.1
 * goto https://developer.mbed.org/handbook/mbed-tools
 * follow instructions:
 * in mbed repo, in /workspace_tools create a file called private_settings.py containing GCC_ARM_PATH = "/home/pj/ToolChains/gcc-arm-none-eabi-4_9-2015q3/bin" 
-* python build.py -m NUCLEO_F411RE -t GCC_ARM
- * platforms: see ??
- * toolchain: see web page above
+* python build.py -m NUCLEO_F411RE -t GCC_ARM -u -d
+ * -m platforms: see ??
+ * -t toolchain: see web page above
+ * -u usb support
+ * -d dsp support
 * wait (approx 10 seconds) untill it is finished
 * check if tests are building: 
  * python workspace_tools/make.py -m NUCLEO_F411RE -t GCC_ARM -p 0 
   * -p indicates which test to be build 
+   * python project.py -L lists all projects
  * deliverables in /build/test/NUCLEO_F411RE/GCC_ARM/
 * export a test: 
  *  python workspace_tools/project.py -m NUCLEO_F411RE -i gcc_arm -p 0
