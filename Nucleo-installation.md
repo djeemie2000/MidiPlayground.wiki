@@ -34,7 +34,11 @@ goto https://developer.mbed.org/handbook/mbed-tools and follow instructions:
  * -t toolchain: see web page above
  * -u usb support
  * -d dsp support
-* wait (approx 10 seconds) untill it is finished
+* wait (approx 10 seconds) until it is finished
+ * the resulting deliverables will be in the /build directory
+  * /mbed contains (common + platform specific) headers and libs
+  * /usb contains (common + platform dependent) USB header and libs
+  * /dsp idem
 * check if tests are building: 
  * python workspace_tools/make.py -m NUCLEO_F411RE -t GCC_ARM -p 0 
   * -p indicates which test to be build 
