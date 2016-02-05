@@ -13,6 +13,7 @@ Required:
  * or gui extract
 * I prefer to copy the extracted directory into a /ToolChains/ directory
 * make a symlink to /opt/local/gcc-arm (this path is used by mbed-cmake)
+ * sudo ln -s /home/pj/ToolChains/gcc-arm-none-eabi-5_2-2015q4/ /opt/local/gcc-arm
 
 ## mbed stuff
 
