@@ -1,8 +1,8 @@
 Installing nucleo support on linux Mint 17.1
 
+Required:
 * toolchain: needed to convert source code into executable
 * mbed HAL/ ... libraries
-* ...
 
 ## ToolChain
 
@@ -11,14 +11,14 @@ Installing nucleo support on linux Mint 17.1
 * extract tarball (e.g. to home/ToolChains)
  * tar xjf gcc-arm-none-eabi-*-yyyymmdd-mac.tar.bz2 
  * or gui extract
+* I prefer to copy the extracted directory into a /ToolChains/ directory
+* make a symlink to /opt/local/gcc-arm (this path is used by mbed-cmake)
 
 ## mbed stuff
 
 ### prerequisites
 
 * make sure python is pre-installed (required by ...)
-* install colorama:
- * https://pypi.python.org/pypi/colorama -> download -> extract -> python setup.py install
 * use pip https://pip.pypa.io/en/latest/installing/ 
  * download get-pip.py and run it
  * now : sudo pip install whatever 
@@ -26,11 +26,11 @@ Installing nucleo support on linux Mint 17.1
 
 ### installation
 
-* goto https://developer.mbed.org/handbook/mbed-tools
-* follow instructions:
-* in mbed repo, in /workspace_tools create a file called private_settings.py containing GCC_ARM_PATH = "/home/pj/ToolChains/gcc-arm-none-eabi-4_9-2015q3/bin" 
+goto https://developer.mbed.org/handbook/mbed-tools and follow instructions:
+
+* in mbed repo, in /workspace_tools create a file called private_settings.py containing GCC_ARM_PATH = "/home/pj/ToolChains/gcc-arm-none-eabi-4_9-2015q3/bin" (replace with the path to your installed toolchain)
 * python build.py -m NUCLEO_F411RE -t GCC_ARM -u -d
- * -m platforms: see ??
+ * -m platforms: for a list of supported platforms see https://developer.mbed.org/platforms/
  * -t toolchain: see web page above
  * -u usb support
  * -d dsp support
